@@ -1,0 +1,8 @@
+name,email
+Aarav Sharma,aarav.sharma@example.com
+Diya Nair,DIYA.NAIR@example.com
+Kabir Verma,kabir.verma@example.com
+Invalid User,not-an-email
+Meera Iyer,meera.iyer@example.com
+,missing.name@example.com
+Aarav Duplicate,aarav.sharma@example.com
